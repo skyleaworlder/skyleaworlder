@@ -3,13 +3,15 @@ skyleaworlder, an ordinary junior software development engineer.
 <h3 align="center">We Are Hiring!</h3>
 <p align="center">We are Trae's Strat & Algo Eng. Team, responsible for AI optimization for <b>@Trae-AI</b> (e.g., Agent System, Context Engineering, Model Adaptation, E2E Metric Analysis etc.).</p>
 
-<p align="center">We are looking for outstanding talents, including interns and experienced engineers.</p>
+<p align="center">We currently have openings for both interns and experienced hires.</p>
 
-<p align="center">If you are passionate about LLM4Code and want to be deeply involved in E2E development, join us!</p>
+<p align="center">If you'd like to apply for an internship, we hope you are already proficient in using AI Coding tools to boost your efficiency and understand their implementation. On that basis, we hope you are strong in both engineering and algorithms, capable of contributing across the full development lifecycle, and that you are interested in—and eager to get deeply involved in—effectiveness engineering.</p>
+
+<p align="center">If you'd like to apply for an experienced position, we hope you bring "insights into effectiveness engineering in the AI Coding space."</p>
 
 <p align="center">Feel free to send your resume to <b>jiagengli@bytedance.com</b>.</p>
 
-<p align="center">You can check https://jobs.bytedance.com/experienced/position/7578857581408061701/detail</p>
+<p align="center">You can click https://jobs.bytedance.com/experienced/position/7578857581408061701/detail to view the job description.</p>
 
 ---
 
@@ -18,9 +20,9 @@ skyleaworlder, an ordinary junior software development engineer.
 
 <p align="center">现在实习、社招均有 hc。</p>
 
-<p align="center">如果您想投递实习岗位，希望您对 AI Coding 领域感兴趣并期望深度参与效果工程。</p>
+<p align="center">如果您想投递实习岗位，希望您已能熟练运用 AI Coding 工具提高效率并掌握各机制的实现原理。在此基础上，希望您工程与算法并重，有参与全流程开发的能力，同时了解并期望深度参与效果工程。</p>
 
-<p align="center">如果您想投递社招岗位，希望您具备 “参与从客户端到服务端的全流程开发能力” 以及 “对 AI Coding 领域效果工程的见解”。</p>
+<p align="center">如果您想投递社招岗位，希望您具备 “对 AI Coding 领域效果工程的见解”。</p>
 
 <p align="center">可将简历投递到这个邮箱：<b>jiagengli@bytedance.com</b>。</p>
 
